@@ -1,0 +1,26 @@
+seed: 42
+
+data:
+  root: "./data"          # local dummy data for now
+  dataset: "ffpp"
+  image_size: 224
+  frames_per_video: 4     # keep small locally
+  sample_strategy: "uniform"
+  train_ratio: 0.67
+  val_ratio: 0.17
+  test_ratio: 0.16
+
+model:
+  name: "convnext_tiny"
+  pretrained: true
+
+train:
+  epochs: 1               # sanity run only
+  batch_size: 2
+  lr: 0.0003
+  weight_decay: 0.01
+  num_workers: 0
+  amp: false
+
+eval:
+  aggregate: "mean"
